@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+
 import '../theme/app_theme.dart';
 import '../utils/age_calculator.dart';
 import '../widgets/empty_dob_notice.dart';
@@ -28,8 +29,8 @@ class BirthdayScreen extends StatelessWidget {
     final message = info.isBirthdayToday
         ? 'Happy Birthday! Wishing you a wonderful year ahead!'
         : info.daysRemaining == 1
-            ? 'Your birthday is tomorrow! Get ready to celebrate!'
-            : 'Every day brings you closer to another joyful celebration.';
+        ? 'Your birthday is tomorrow! Get ready to celebrate!'
+        : 'Every day brings you closer to another joyful celebration.';
 
     return SafeArea(
       child: SingleChildScrollView(
@@ -64,19 +65,19 @@ class BirthdayScreen extends StatelessWidget {
                   ),
                   const SizedBox(height: 20),
                   Text(
-                    info.isBirthdayToday
-                        ? 'Today!'
-                        : '${info.daysRemaining}',
+                    info.isBirthdayToday ? 'Today!' : '${info.daysRemaining}',
                     style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-                          fontSize: 44,
-                          fontWeight: FontWeight.w800,
-                          color: AppColors.primary,
-                        ),
+                      fontSize: 44,
+                      fontWeight: FontWeight.w800,
+                      color: AppColors.primary,
+                    ),
                   ),
                   if (!info.isBirthdayToday) ...[
                     const SizedBox(height: 4),
                     Text(
-                      info.daysRemaining == 1 ? 'Day Remaining' : 'Days Remaining',
+                      info.daysRemaining == 1
+                          ? 'Day Remaining'
+                          : 'Days Remaining',
                       style: Theme.of(context).textTheme.titleMedium,
                     ),
                   ],

@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+
 import '../utils/age_calculator.dart';
 import 'about_screen.dart';
 import 'birthday_screen.dart';
@@ -35,9 +36,8 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
         _currentIndex = 1; // Switch to Results tab
       });
     } catch (e) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(e.toString())),
-      );
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(e.toString())));
     }
   }
 
@@ -64,14 +64,8 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
         onCalculate: _calculateAge,
         onReset: _reset,
       ),
-      ResultsScreen(
-        ageResult: _ageResult,
-        onGoHome: _goHome,
-      ),
-      BirthdayScreen(
-        countdown: _birthdayCountdown,
-        onGoHome: _goHome,
-      ),
+      ResultsScreen(ageResult: _ageResult, onGoHome: _goHome),
+      BirthdayScreen(countdown: _birthdayCountdown, onGoHome: _goHome),
       const AboutScreen(),
     ];
 

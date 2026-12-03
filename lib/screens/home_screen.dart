@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+
 import '../theme/app_theme.dart';
 import '../utils/age_calculator.dart';
 import '../widgets/peach_card.dart';
@@ -20,7 +21,8 @@ class HomeScreen extends StatelessWidget {
   Future<void> _pickDate(BuildContext context) async {
     final now = DateTime.now();
     final today = DateTime(now.year, now.month, now.day);
-    final initialDate = selectedDob ?? DateTime(today.year - 20, today.month, today.day);
+    final initialDate =
+        selectedDob ?? DateTime(today.year - 20, today.month, today.day);
 
     final picked = await showDatePicker(
       context: context,
@@ -32,11 +34,11 @@ class HomeScreen extends StatelessWidget {
         return Theme(
           data: Theme.of(context).copyWith(
             colorScheme: Theme.of(context).colorScheme.copyWith(
-                  primary: AppColors.primary,
-                  onPrimary: AppColors.white,
-                  surface: AppColors.background,
-                  onSurface: AppColors.mainText,
-                ),
+              primary: AppColors.primary,
+              onPrimary: AppColors.white,
+              surface: AppColors.background,
+              onSurface: AppColors.mainText,
+            ),
           ),
           child: child!,
         );
@@ -64,9 +66,8 @@ class HomeScreen extends StatelessWidget {
             const SizedBox(height: 6),
             Text(
               'Discover your age journey.',
-              style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                    color: AppColors.secondaryText,
-                  ),
+              style: Theme.of(context).textTheme.bodyLarge
+                  ?.copyWith(color: AppColors.secondaryText),
             ),
             const SizedBox(height: 28),
             PeachCard(
@@ -102,9 +103,7 @@ class HomeScreen extends StatelessWidget {
                               selectedDob != null
                                   ? AgeCalculator.formatDate(selectedDob!)
                                   : 'Tap to choose your birth date',
-                              style: Theme.of(context)
-                                  .textTheme
-                                  .titleMedium
+                              style: Theme.of(context).textTheme.titleMedium
                                   ?.copyWith(
                                     fontSize: 18,
                                     color: selectedDob != null
@@ -132,7 +131,9 @@ class HomeScreen extends StatelessWidget {
                   if (selectedDob == null) {
                     ScaffoldMessenger.of(context).showSnackBar(
                       SnackBar(
-                        content: const Text('Please select your date of birth first.'),
+                        content: const Text(
+                          'Please select your date of birth first.',
+                        ),
                         backgroundColor: AppColors.primary,
                         behavior: SnackBarBehavior.floating,
                         shape: RoundedRectangleBorder(

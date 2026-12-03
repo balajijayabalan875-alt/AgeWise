@@ -146,96 +146,84 @@ class AgeCalculator {
         sign: 'Aries',
         symbol: '♈',
         dateRange: 'Mar 21 – Apr 19',
-        description:
-            'Bold, energetic, and pioneering. Aries brings enthusiasm and courage to every new beginning.',
+        description: 'Bold, energetic, and pioneering. Aries brings enthusiasm and courage to every new beginning.',
       );
     } else if ((m == 4 && d >= 20) || (m == 5 && d <= 20)) {
       return const ZodiacInfo(
         sign: 'Taurus',
         symbol: '♉',
         dateRange: 'Apr 20 – May 20',
-        description:
-            'Grounded, patient, and reliable. Taurus appreciates comfort, beauty, and steady progress.',
+        description: 'Grounded, patient, and reliable. Taurus appreciates comfort, beauty, and steady progress.',
       );
     } else if ((m == 5 && d >= 21) || (m == 6 && d <= 20)) {
       return const ZodiacInfo(
         sign: 'Gemini',
         symbol: '♊',
         dateRange: 'May 21 – Jun 20',
-        description:
-            'Curious, adaptable, and expressive. Gemini loves learning, connecting, and sharing ideas.',
+        description: 'Curious, adaptable, and expressive. Gemini loves learning, connecting, and sharing ideas.',
       );
     } else if ((m == 6 && d >= 21) || (m == 7 && d <= 22)) {
       return const ZodiacInfo(
         sign: 'Cancer',
         symbol: '♋',
         dateRange: 'Jun 21 – Jul 22',
-        description:
-            'Nurturing, intuitive, and loyal. Cancer values home, deep bonds, and heartfelt care.',
+        description: 'Nurturing, intuitive, and loyal. Cancer values home, deep bonds, and heartfelt care.',
       );
     } else if ((m == 7 && d >= 23) || (m == 8 && d <= 22)) {
       return const ZodiacInfo(
         sign: 'Leo',
         symbol: '♌',
         dateRange: 'Jul 23 – Aug 22',
-        description:
-            'Warm-hearted, creative, and confident. Leo radiates generosity and natural leadership.',
+        description: 'Warm-hearted, creative, and confident. Leo radiates generosity and natural leadership.',
       );
     } else if ((m == 8 && d >= 23) || (m == 9 && d <= 22)) {
       return const ZodiacInfo(
         sign: 'Virgo',
         symbol: '♍',
         dateRange: 'Aug 23 – Sep 22',
-        description:
-            'Thoughtful, practical, and detail-oriented. Virgo brings clarity and kindness to everyday life.',
+        description: 'Thoughtful, practical, and detail-oriented. Virgo brings clarity and kindness to everyday life.',
       );
     } else if ((m == 9 && d >= 23) || (m == 10 && d <= 22)) {
       return const ZodiacInfo(
         sign: 'Libra',
         symbol: '♎',
         dateRange: 'Sep 23 – Oct 22',
-        description:
-            'Harmonious, fair-minded, and charming. Libra seeks balance, peace, and meaningful connection.',
+        description: 'Harmonious, fair-minded, and charming. Libra seeks balance, peace, and meaningful connection.',
       );
     } else if ((m == 10 && d >= 23) || (m == 11 && d <= 21)) {
       return const ZodiacInfo(
         sign: 'Scorpio',
         symbol: '♏',
         dateRange: 'Oct 23 – Nov 21',
-        description:
-            'Passionate, resourceful, and determined. Scorpio dives deep with focus and quiet strength.',
+        description: 'Passionate, resourceful, and determined. Scorpio dives deep with focus and quiet strength.',
       );
     } else if ((m == 11 && d >= 22) || (m == 12 && d <= 21)) {
       return const ZodiacInfo(
         sign: 'Sagittarius',
         symbol: '♐',
         dateRange: 'Nov 22 – Dec 21',
-        description:
-            'Optimistic, adventurous, and philosophical. Sagittarius loves exploring new horizons.',
+        description: 'Optimistic, adventurous, and philosophical. Sagittarius loves exploring new horizons.',
       );
     } else if ((m == 12 && d >= 22) || (m == 1 && d <= 19)) {
       return const ZodiacInfo(
         sign: 'Capricorn',
         symbol: '♑',
         dateRange: 'Dec 22 – Jan 19',
-        description:
-            'Disciplined, wise, and ambitious. Capricorn builds lasting achievements step by step.',
+        description: 'Disciplined, wise, and ambitious. Capricorn builds lasting achievements step by step.',
       );
     } else if ((m == 1 && d >= 20) || (m == 2 && d <= 18)) {
       return const ZodiacInfo(
         sign: 'Aquarius',
         symbol: '♒',
         dateRange: 'Jan 20 – Feb 18',
-        description:
-            'Original, humanitarian, and independent. Aquarius imagines brighter futures for everyone.',
+        description: 'Original, humanitarian, and independent. Aquarius imagines brighter futures for everyone.',
       );
     } else {
       return const ZodiacInfo(
         sign: 'Pisces',
         symbol: '♓',
         dateRange: 'Feb 19 – Mar 20',
-        description:
-            'Compassionate, artistic, and gentle. Pisces brings empathy and imagination to the world.',
+        description: 'Compassionate, artistic, and gentle. Pisces brings empathy and imagination to the world.',
       );
     }
   }
@@ -243,8 +231,18 @@ class AgeCalculator {
   /// Formats a [DateTime] as `MMM d, yyyy` (e.g., `Mar 15, 1998`) without external packages.
   static String formatDate(DateTime date) {
     const months = [
-      'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
-      'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec',
+      'Jan',
+      'Feb',
+      'Mar',
+      'Apr',
+      'May',
+      'Jun',
+      'Jul',
+      'Aug',
+      'Sep',
+      'Oct',
+      'Nov',
+      'Dec',
     ];
     return '${months[date.month - 1]} ${date.day}, ${date.year}';
   }

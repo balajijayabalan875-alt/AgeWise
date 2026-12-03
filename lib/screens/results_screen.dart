@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+
 import '../theme/app_theme.dart';
 import '../utils/age_calculator.dart';
 import '../widgets/empty_dob_notice.dart';
@@ -48,8 +49,14 @@ class ResultsScreen extends StatelessWidget {
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceAround,
                 children: [
-                  _AgeUnitColumn(value: result.years.toString(), label: 'Years'),
-                  _AgeUnitColumn(value: result.months.toString(), label: 'Months'),
+                  _AgeUnitColumn(
+                    value: result.years.toString(),
+                    label: 'Years',
+                  ),
+                  _AgeUnitColumn(
+                    value: result.months.toString(),
+                    label: 'Months',
+                  ),
                   _AgeUnitColumn(value: result.days.toString(), label: 'Days'),
                 ],
               ),
@@ -119,18 +126,18 @@ class _AgeUnitColumn extends StatelessWidget {
         Text(
           value,
           style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-                fontSize: 34,
-                fontWeight: FontWeight.w800,
-                color: AppColors.primary,
-              ),
+            fontSize: 34,
+            fontWeight: FontWeight.w800,
+            color: AppColors.primary,
+          ),
         ),
         const SizedBox(height: 4),
         Text(
           label,
           style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                fontWeight: FontWeight.w600,
-                color: AppColors.mainText,
-              ),
+            fontWeight: FontWeight.w600,
+            color: AppColors.mainText,
+          ),
         ),
       ],
     );

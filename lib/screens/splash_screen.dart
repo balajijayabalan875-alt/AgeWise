@@ -1,5 +1,7 @@
 import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
+
 import '../theme/app_theme.dart';
 import 'main_navigation_screen.dart';
 
@@ -89,19 +91,19 @@ class _SplashScreenState extends State<SplashScreen>
                   Text(
                     'AgeWise',
                     style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-                          fontSize: 34,
-                          fontWeight: FontWeight.w800,
-                          color: AppColors.mainText,
-                        ),
+                      fontSize: 34,
+                      fontWeight: FontWeight.w800,
+                      color: AppColors.mainText,
+                    ),
                   ),
                   const SizedBox(height: 10),
                   Text(
                     'Every year tells a story.',
                     style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                          color: AppColors.secondaryText,
-                          fontSize: 16,
-                          fontStyle: FontStyle.italic,
-                        ),
+                      color: AppColors.secondaryText,
+                      fontSize: 16,
+                      fontStyle: FontStyle.italic,
+                    ),
                     textAlign: TextAlign.center,
                   ),
                 ],

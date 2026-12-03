@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+
 import '../theme/app_theme.dart';
 import '../utils/age_calculator.dart';
 import '../widgets/peach_card.dart';
@@ -11,9 +12,7 @@ class ZodiacScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Zodiac Sign'),
-      ),
+      appBar: AppBar(title: const Text('Zodiac Sign')),
       body: SafeArea(
         child: SingleChildScrollView(
           padding: const EdgeInsets.all(24),
@@ -38,7 +37,8 @@ class ZodiacScreen extends StatelessWidget {
                     const SizedBox(height: 20),
                     Text(
                       zodiac.sign,
-                      style: Theme.of(context).textTheme.headlineMedium?.copyWith(
+                      style: Theme.of(context).textTheme.headlineMedium
+                          ?.copyWith(
                             fontSize: 30,
                             fontWeight: FontWeight.w800,
                             color: AppColors.primary,
@@ -47,9 +47,8 @@ class ZodiacScreen extends StatelessWidget {
                     const SizedBox(height: 6),
                     Text(
                       zodiac.dateRange,
-                      style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                            color: AppColors.secondaryText,
-                          ),
+                      style: Theme.of(context).textTheme.titleMedium
+                          ?.copyWith(color: AppColors.secondaryText),
                     ),
                     const SizedBox(height: 20),
                     Text(
