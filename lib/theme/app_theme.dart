@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Warm Peach & White – Friendly Design color palette and Material 3 theme.
 class AppColors {
