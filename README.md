@@ -1,6 +1,6 @@
 # AGEWISE--FLUTTER
 
-A new Flutter project.
+Simply detect age ...thats it
 
 ## Getting Started
 
